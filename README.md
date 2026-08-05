@@ -6,7 +6,7 @@ This project is a comprehensive full-stack application developed as a synthesis 
 
 ---
 
-## 🛠️ Project Architecture
+## Project Architecture
 
 The application implements a decoupled architecture where the frontend and backend communicate via a RESTful contract:
 
@@ -17,15 +17,15 @@ The application implements a decoupled architecture where the frontend and backe
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
-### 🟢 Backend (Spring Boot)
+###  Backend (Spring Boot)
 * **RESTful API:** Provides endpoints for CRUD operations (Create, Read, Update, Delete) on product data.
 * **Data Persistence:** Uses Spring Data JPA with an H2 in-memory database (easily switchable to MySQL/PostgreSQL).
 * **Security:** Basic Authentication and Role-Based Access Control (RBAC) to protect sensitive actions.
 * **Validation:** Implementation of JSR-303 Bean Validation for data integrity.
 
-### 🔴 Frontend (Angular)
+###  Frontend (Angular)
 * **Standalone Architecture:** Leverages the latest Angular features to eliminate the need for `NgModules`.
 * **Service-Oriented Design:** Centralized data logic in `ProductService` using **RxJS Observables**.
 * **Dynamic UI:** * Search/Filter functionality.
@@ -46,7 +46,7 @@ The application implements a decoupled architecture where the frontend and backe
 
 ---
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 ### 1. Backend Setup
 1. Open the backend project in your IDE (IntelliJ/Eclipse).
@@ -65,7 +65,7 @@ Bash
 ng serve
 Open your browser to http://localhost:4200.
 
-📂 Project Structure
+ Project Structure
 Plaintext
 ├── src/
 │   ├── app/
