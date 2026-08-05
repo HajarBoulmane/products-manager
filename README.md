@@ -1,78 +1,100 @@
-Markdown
-# Full-Stack Product Management System
-### Spring Boot & Angular 21 Synthesis Project
+# Product Management System
 
-This project is a comprehensive full-stack application developed as a synthesis of the **Master II-BDCC** module. It demonstrates the integration of a **Spring Boot REST API** with a modern **Angular Single Page Application (SPA)**.
+A full-stack product management application built with **Spring Boot** and **Angular**. The project demonstrates the development of a RESTful backend integrated with a modern Angular single-page application, following a clean client-server architecture and industry best practices.
 
----
+## Overview
 
-## Project Architecture
+The application allows users to manage products through a responsive web interface while exposing a secure REST API for product operations. It was developed to showcase full-stack development skills, including backend API design, frontend development, security, and data persistence.
 
-The application implements a decoupled architecture where the frontend and backend communicate via a RESTful contract:
+## Features
 
-* **Backend:** Spring Boot (Java), Spring Data JPA, Spring Security.
-* **Frontend:** Angular (Standalone Components), TypeScript, RxJS, Bootstrap 5.
+### Backend
+- RESTful API for product management
+- CRUD operations (Create, Read, Update, Delete)
+- Spring Data JPA for data persistence
+- Spring Security with Basic Authentication and role-based access control
+- Bean Validation for request validation
+- H2 database for development (compatible with MySQL or PostgreSQL)
 
+### Frontend
+- Angular standalone components
+- Service-based architecture using RxJS
+- Product listing, creation, update, and deletion
+- Search and filtering functionality
+- Responsive interface built with Bootstrap 5
+- Reactive state management with Observables
 
+## Technology Stack
 
----
+| Layer | Technologies |
+|--------|--------------|
+| Frontend | Angular 21, TypeScript, RxJS, Bootstrap 5 |
+| Backend | Java 17, Spring Boot 3, Spring Data JPA, Maven |
+| Security | Spring Security |
+| Database | H2 Database |
 
-##  Key Features
+## Project Structure
 
-###  Backend (Spring Boot)
-* **RESTful API:** Provides endpoints for CRUD operations (Create, Read, Update, Delete) on product data.
-* **Data Persistence:** Uses Spring Data JPA with an H2 in-memory database (easily switchable to MySQL/PostgreSQL).
-* **Security:** Basic Authentication and Role-Based Access Control (RBAC) to protect sensitive actions.
-* **Validation:** Implementation of JSR-303 Bean Validation for data integrity.
+```
+.
+├── backend/
+│   ├── src/
+│   ├── pom.xml
+│   └── ...
+├── My-Angular-App/
+│   ├── src/
+│   ├── package.json
+│   └── ...
+└── README.md
+```
 
-###  Frontend (Angular)
-* **Standalone Architecture:** Leverages the latest Angular features to eliminate the need for `NgModules`.
-* **Service-Oriented Design:** Centralized data logic in `ProductService` using **RxJS Observables**.
-* **Dynamic UI:** * Search/Filter functionality.
-    * Interactive data table with `*ngFor`.
-    * Conditional styling using `[ngClass]`.
-    * Reactive Event Handling for deletions and selections.
+## Getting Started
 
----
+### Backend
 
-## 💻 Tech Stack
+```bash
+cd backend
+mvn spring-boot:run
+```
 
-| Layer | Technology |
-| :--- | :--- |
-| **Frontend** | Angular 21, TypeScript, Bootstrap 5 |
-| **Backend** | Java 17, Spring Boot 3, Maven |
-| **Security** | Spring Security |
-| **Database** | H2 Database (Dev) |
+The backend runs on:
 
----
+```
+http://localhost:8084
+```
 
-##  Installation & Setup
+### Frontend
 
-### 1. Backend Setup
-1. Open the backend project in your IDE (IntelliJ/Eclipse).
-2. Ensure you have Maven installed.
-3. Run the application using the `main` method in the Spring Boot Application class.
-4. The server starts at `http://localhost:8084`.
-
-### 2. Frontend Setup
-1. Navigate to the `My-Angular-App` folder.
-2. Install the necessary dependencies:
-   ```bash
-   npm install
-Run the development server:
-
-Bash
+```bash
+cd My-Angular-App
+npm install
 ng serve
-Open your browser to http://localhost:4200.
+```
 
- Project Structure
-Plaintext
-├── src/
-│   ├── app/
-│   │   ├── services/
-│   │   │   └── product.service.ts   <-- Data Logic
-│   │   ├── app.ts                   <-- Main Component Class
-│   │   ├── app.html                 <-- View Template
-│   │   └── app.css                  <-- Component Styles
-│   ├── main.ts                      <-- App Entry Point
-│   └── styles.css                   <-- Global Styles (Bootstrap)
+The frontend runs on:
+
+```
+http://localhost:4200
+```
+
+## Architecture
+
+The application follows a decoupled client-server architecture.
+
+- Angular consumes the REST API exposed by Spring Boot.
+- Spring Boot handles business logic, security, validation, and persistence.
+- Spring Data JPA manages database interactions.
+- Spring Security protects API endpoints through authentication and authorization.
+
+## Learning Outcomes
+
+This project demonstrates practical experience with:
+
+- REST API development
+- Full-stack application architecture
+- Angular standalone components
+- Spring Boot and Spring Security
+- Data persistence using Spring Data JPA
+- Client-server communication
+- Authentication and authorization
+- Clean separation between frontend and backend
